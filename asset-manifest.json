@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/React-Portfolio/static/css/main.b5a73232.css",
+    "main.js": "/React-Portfolio/static/js/main.7b1251ec.js",
+    "static/js/415.4d6acbeb.chunk.js": "/React-Portfolio/static/js/415.4d6acbeb.chunk.js",
+    "static/js/787.1ed0c42c.chunk.js": "/React-Portfolio/static/js/787.1ed0c42c.chunk.js",
+    "static/media/ELearning.png": "/React-Portfolio/static/media/ELearning.25e00a15438633320cc7.png",
+    "static/media/IDCBREAST.jpg": "/React-Portfolio/static/media/IDCBREAST.bcfa7a2ee253017ed649.jpg",
+    "static/media/home-main.svg": "/React-Portfolio/static/media/home-main.541f8179af8209ce03ccf2178fe62dbf.svg",
+    "static/media/about.png": "/React-Portfolio/static/media/about.aee0f771fbfc1e7b8fa8.png",
+    "static/media/SB SDE .pdf": "/React-Portfolio/static/media/SB SDE .0df937fecc9131890af7.pdf",
+    "static/media/profile.jpg": "/React-Portfolio/static/media/profile.6eae6e77eb12aee931d5.jpg",
+    "static/media/home-bg.jpg": "/React-Portfolio/static/media/home-bg.dc52d5d40a40b13154b0.jpg",
+    "static/media/Restro.jpeg": "/React-Portfolio/static/media/Restro.e18cc77df1a2eb09c825.jpeg",
+    "static/media/pre.svg": "/React-Portfolio/static/media/pre.d4812f51c8c80976eaab.svg",
+    "index.html": "/React-Portfolio/index.html",
+    "main.b5a73232.css.map": "/React-Portfolio/static/css/main.b5a73232.css.map",
+    "main.7b1251ec.js.map": "/React-Portfolio/static/js/main.7b1251ec.js.map",
+    "415.4d6acbeb.chunk.js.map": "/React-Portfolio/static/js/415.4d6acbeb.chunk.js.map",
+    "787.1ed0c42c.chunk.js.map": "/React-Portfolio/static/js/787.1ed0c42c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b5a73232.css",
+    "static/js/main.7b1251ec.js"
+  ]
+}
